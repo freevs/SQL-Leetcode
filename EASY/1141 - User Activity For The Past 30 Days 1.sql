@@ -14,5 +14,5 @@ insert into Activity_1141(user_id, session_id,activity_date, activity_type)value
 
 select activity_date, count(distinct user_id) as active_users 
 from Activity_1141 
-where activity_date between date_add('2019-07-27', interval -29 day) and '2019-07-27'
+where activity_date BETWEEN '2019-06-28' AND '2019-07-27'
 group by activity_date
